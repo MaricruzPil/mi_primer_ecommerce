@@ -1,0 +1,44 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #f8f9fa, #e9ecef);
+}
+
+h1 {
+    font-weight: bold;
+    color: #343a40;
+}
+
+/* Tarjetas */
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Imagen del producto */
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Botones */
+.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+    border-radius: 10px;
+}
+
+.btn-success {
+    border-radius: 10px;
+}
+
+/* Carrito */
+#carrito li {
+    border-radius: 10px;
+}

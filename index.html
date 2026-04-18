@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mini E-commerce</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+<div class="container my-4">
+    <h1 class="text-center mb-4">Mini E-commerce</h1>
+
+    <!-- Productos -->
+    <div class="row" id="productos"></div>
+
+    <hr>
+
+    <!-- Carrito -->
+    <h3>Carrito de compras</h3>
+    <ul class="list-group mb-3" id="carrito"></ul>
+    <h4>Total: $<span id="total">0</span></h4>
+    <button class="btn btn-success" onclick="finalizarCompra()">Finalizar compra</button>
+</div>
+
+    <!-- FOOTER -->
+    <footer class="footer-custom" style="text-align: center;" >
+            © 2026 Tecnológico Nacional de México campus Pachuca -
+            Negocios electrónicos II -
+
+            Pineda Lara Maricruz
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
