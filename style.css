@@ -1,3 +1,6 @@
+/* ===============================
+   ESTILO GENERAL
+=============================== */
 body {
     font-family: 'Segoe UI', sans-serif;
     background: linear-gradient(to right, #f8f9fa, #e9ecef);
@@ -8,37 +11,153 @@ h1 {
     color: #343a40;
 }
 
-/* Tarjetas */
+/* Contenedor más compacto */
+.container {
+    max-width: 1100px;
+}
+
+/* ===============================
+   GRID DE PRODUCTOS
+=============================== */
+.row {
+    gap: 15px;
+}
+
+/* ===============================
+   TARJETAS
+=============================== */
 .card {
     border: none;
     border-radius: 15px;
-    transition: transform 0.2s, box-shadow 0.2s;
     overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    height: 100%;
 }
 
 .card:hover {
     transform: translateY(-5px);
-    box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
 }
 
-/* Imagen del producto */
-.card img {
-    height: 200px;
-    object-fit: cover;
+/* Card personalizada */
+.producto-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
-/* Botones */
+/* ===============================
+   IMÁGENES (ARREGLO CLAVE)
+=============================== */
+.producto-img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain; /* 🔥 NO se deforma */
+    padding: 10px;
+}
+
+/* ===============================
+   CONTENIDO
+=============================== */
+.card-body {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Título */
+.card-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+/* Precio */
+.text-success {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* ===============================
+   BOTONES
+=============================== */
 .btn-primary {
     background-color: #0d6efd;
     border: none;
-    border-radius: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
 }
 
 .btn-success {
-    border-radius: 10px;
+    border-radius: 20px;
+    font-weight: bold;
 }
 
-/* Carrito */
+/* ===============================
+   CARRITO
+=============================== */
 #carrito li {
     border-radius: 10px;
+    margin-bottom: 5px;
+}
+
+/* ===============================
+   FOOTER
+=============================== */
+.footer-custom {
+    margin-top: 40px;
+    padding: 15px;
+    background-color: #212529;
+    color: white;
+    font-size: 14px;
+}
+/* Contenedor de logos */
+.logos-container {
+    display: flex;
+    justify-content: center;  /* centra horizontal */
+    align-items: center;
+    gap: 20px;                /* espacio entre logos */
+    margin-bottom: 15px;
+}
+
+/* Logos */
+.logo {
+    height: 60px;   /* ajusta tamaño */
+    object-fit: contain;
+}
+/* Fondo blanco SOLO para los logos */
+.header-top {
+    display: flex;
+    justify-content: space-between; /* 🔥 uno a cada lado */
+    align-items: center;
+    background-color: white;        /* 🔥 quita fondo gris */
+    padding: 10px 40px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Logos */
+.logo {
+    height: 60px;
+    object-fit: contain;
+}
+
+/* OPCIONAL: quitar fondo gris general */
+body {
+    background: #ffffff; /* blanco limpio */
+}
+/* Contenedor del carrito */
+.carrito-container {
+    max-width: 500px;
+    margin: 0 auto; /* 🔥 centra TODO */
+}
+
+/* Centrar items del carrito */
+#carrito {
+    text-align: left; /* mantiene los productos alineados bonito */
 }

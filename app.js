@@ -18,9 +18,9 @@ const contenedor = document.getElementById("productos");
 
 productos.forEach(producto => {
   contenedor.innerHTML += `
-    <div class="col-md-4 mb-4">
+    <div class="col-sm-6 col-md-4 col-lg-3">
       <div class="card shadow-sm h-100 producto-card">
-        <img src="${producto.img}" class="card-img-center producto-img" alt="${producto.nombre}" style= "width:50%; height:auto">
+        <img src="${producto.img}" class="card-img-top producto-img" alt="${producto.nombre}">
         <div class="card-body text-center">
           <h5 class="card-title fw-bold">${producto.nombre}</h5>
           <p class="text-success fs-5">$${producto.precio.toLocaleString("es-MX")}</p>
